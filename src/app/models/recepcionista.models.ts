@@ -1,8 +1,23 @@
 export interface RecepcionistaResponseModel{
-    id: number;
+    id: string;
     nome: string;
     status: boolean;
 }
 
 
+export interface RecepcionistaCriarRequestModel{
+    nome: string;
+}
+
+
+export interface RecepcionistaEditarRequestModel{
+    nome: string
+}
+
+
+export interface RecepcionistaPesquisaRequestModel{
+    id: string;
+    nome: string;
+    status: boolean;
+}
 

@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 
 export const routes: Routes = [
-    {path: '', loadComponent: () => import('./pages/recepcionistas/list/list').then((m)=> m.List)}
+    {path: 'recepcionista', loadComponent: () => import('./pages/recepcionistas/list/list').then((m)=> m.List)},
+    {path: 'pacientes', loadComponent: () => import('./pages/pacientes/list/list').then((m)=> m.List)}
 ];
