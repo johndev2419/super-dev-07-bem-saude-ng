@@ -1,0 +1,21 @@
+<div class="space-y-6">
+
+    <div class="flex justify-between">
+        <div>
+            <h1 class="text-2x1 font-bold  text-white-900">Consultas</h1>
+            <p class="text-green-600">Gerenciamento de consultas</p>
+        </div>
+
+        <p-button label="Nova Consulta" icon="fa fa-plus" (onClick)="showDialog()"></p-button>
+    </div>
+    
+
+    <div class="bg-white rounded-xl shadow-sm p-4">
+        <div class="flex flex-row gap-4">
+            <div >
+            <p-datePicker [(ngModel)]="date" mask="99/99/999" placeholder="24/05/2026" slotchar="24/05/2026"></p-datePicker>
+            </div>
+
+        </div>
+
+    </div>

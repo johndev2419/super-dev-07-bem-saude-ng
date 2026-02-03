@@ -29,13 +29,13 @@ export class List {
   private readonly formBuilder = inject(FormBuilder);
   pacienteForm = this.formBuilder.group({
     nome:['',[Validators.required, Validators.minLength(3), Validators.maxLength(100)]],
-    telefone:['',[Validators.maxLength(15)]],
+    telefone:['',[Validators.maxLength(14)]],
     cpf:['',[Validators.required, Validators.maxLength(15)]],
     dataNascimento: ['',[Validators.required]],
     email: [null,[Validators.email, Validators.maxLength(60)]],
     endereco: [null,[Validators.maxLength(45)]],
     observacao: [null],
-    tipoSanguineo: ['o+',[Validators.required]],
+    tipoSanguineo: ['O+',[Validators.required]],
 
   });
 
@@ -119,4 +119,17 @@ tipoSanguineoOpcoes: string [] = ['A+', 'A-', 'B+', 'B-', 'AB-','O+','O-'];
   showDialog(): void {
   this.visible = true
   }
+
+
+  cancelar(){
+    this.visible = false;
+    this.pacienteForm.reset();
+  }
+
+  salvar(){
+
+  }
+
+
+  
 }
